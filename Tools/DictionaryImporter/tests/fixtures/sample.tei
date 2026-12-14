@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <text>
+    <body xml:lang="en">
+      <entry>
+        <form>
+          <orth>bright</orth>
+          <pron>/brait/</pron>
+        </form>
+        <gramGrp><pos>adj</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>明亮的</quote></cit>
+          <sense><def>Giving out much light.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>bright</orth></form>
+        <gramGrp><pos>n</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>亮色</quote></cit>
+          <sense><def>A vivid color.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>child</orth></form>
+        <gramGrp><pos>n</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>儿童</quote></cit>
+          <sense><def>A young person.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>give</orth></form>
+        <gramGrp><pos>v</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>给予</quote></cit>
+          <sense><def>To transfer possession.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>run</orth></form>
+        <gramGrp><pos>v</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>跑</quote></cit>
+          <sense><def>To move quickly on foot.</def></sense>
+        </sense>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote /></cit>
+          <sense><def>This empty translation is intentionally skipped.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>Set</orth></form>
+        <gramGrp><pos>pn</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>赛特</quote></cit>
+          <sense><def>An Egyptian god.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>Set</orth></form>
+        <gramGrp><pos>adj</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>准备好的</quote></cit>
+          <sense><def>Ready or prepared.</def></sense>
+        </sense>
+      </entry>
+      <entry>
+        <form><orth>Set</orth></form>
+        <gramGrp><pos>n</pos></gramGrp>
+        <sense>
+          <cit type="trans" xml:lang="zh"><quote>一套</quote></cit>
+          <sense><def>A matching collection.</def></sense>
+        </sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

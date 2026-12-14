@@ -1,0 +1,5273 @@
+{
+  "evaluation_date": "2026-07-23",
+  "review_set": {
+    "case_count": 120,
+    "decision_thresholds": {
+      "any_gloss_match_ratio": 0.9,
+      "coverage_ratio": 0.95,
+      "first_gloss_match_ratio": 0.8,
+      "usable_chinese_gloss_ratio": 0.9
+    },
+    "path": "Tools/DictionaryBenchmark/review_words.json",
+    "sha256": "2b6b96250d40ac7718697c4d75f02588a06692c92951d55172cbc5e0e8abaac6"
+  },
+  "schema_version": 1,
+  "sources": {
+    "ecdict_internal_reference": {
+      "cases": [
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "set",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "save",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "mark",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "may",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "nice",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bath",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "jack",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "earth",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "atlas",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "acre",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spring",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bank",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "light",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "right",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "watch",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "match",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "mean",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "kind",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "fair",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "sound",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "point",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "charge",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "current",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "novel",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "figure",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "draft",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "issue",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "scale",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "case",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "matter",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "corridor",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "melancholy",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "courage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "curious",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "fascinate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "whisper",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "glance",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "murmur",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "tremble",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "shadow",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "lantern",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "staircase",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "meadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "cottage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "carriage",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "servant",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "stranger",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "journey",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "silence",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "sudden",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "weary",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "gentle",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "fierce",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "ancient",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "narrow",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "beneath",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "beyond",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scarcely",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "despite",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "vanish",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "evidence",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "theory",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "method",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "research",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "economy",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "climate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "species",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "energy",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "policy",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "resource",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "structure",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "process",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "function",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "system",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "network",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "context",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "culture",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "society",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "history",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "language",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "memory",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "attention",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "behavior",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "technology",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "environment",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "consequence",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "principle",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "analysis",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "data",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "measure",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "children",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "gave",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "teeth",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "running",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "written",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "went",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "better",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "leaves",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "wolves",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "studies",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carried",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "beginning",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "stopped",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "chosen",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "understood",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "terrible",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "Iran",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "chaos",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "melody",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "resemble",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "resolve",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "candidate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "dictionary",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "spelling",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "photograph",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "ambiguous",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "definition",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "transcript",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "recognize",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "pronunciation",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        }
+      ],
+      "categories": {
+        "device": {
+          "any_gloss_match_ratio": 1.0,
+          "any_gloss_matches": 15,
+          "average_sense_count": 1.73,
+          "cases": 15,
+          "coverage_ratio": 1.0,
+          "covered": 15,
+          "first_gloss_match_ratio": 0.8667,
+          "first_gloss_matches": 13,
+          "query_present": 15,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 15,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "fiction": {
+          "any_gloss_match_ratio": 0.9333,
+          "any_gloss_matches": 28,
+          "average_sense_count": 2.03,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.9,
+          "first_gloss_matches": 27,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "inflection": {
+          "any_gloss_match_ratio": 1.0,
+          "any_gloss_matches": 15,
+          "average_sense_count": 2.93,
+          "cases": 15,
+          "coverage_ratio": 1.0,
+          "covered": 15,
+          "first_gloss_match_ratio": 0.8667,
+          "first_gloss_matches": 13,
+          "query_present": 15,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 15,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "nonfiction": {
+          "any_gloss_match_ratio": 0.9667,
+          "any_gloss_matches": 29,
+          "average_sense_count": 2.17,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.9667,
+          "first_gloss_matches": 29,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "polysemy": {
+          "any_gloss_match_ratio": 1.0,
+          "any_gloss_matches": 30,
+          "average_sense_count": 3.23,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.9333,
+          "first_gloss_matches": 28,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        }
+      },
+      "metadata": {
+        "byte_count": 65933428,
+        "license": "Repository declares MIT; assembled definition provenance is not established",
+        "redistribution_status": "internal-reference-only",
+        "revision": "bc015ed2e24a7abef49fc6dbbb7fe32c1dadaf8b",
+        "sha256": "1a6947e04785db63613a92e14903cdae7954f7e84860b10e68e5c7cbb3f9c3cf"
+      },
+      "quality_gate": {
+        "failures": [],
+        "passed": true
+      },
+      "summary": {
+        "any_gloss_match_ratio": 0.975,
+        "any_gloss_matches": 117,
+        "average_sense_count": 2.44,
+        "cases": 120,
+        "coverage_ratio": 1.0,
+        "covered": 120,
+        "first_gloss_match_ratio": 0.9167,
+        "first_gloss_matches": 110,
+        "query_present": 120,
+        "query_present_ratio": 1.0,
+        "usable_chinese_gloss": 120,
+        "usable_chinese_gloss_ratio": 1.0
+      }
+    },
+    "freedict_source_order": {
+      "cases": [
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "set",
+          "query_present": true,
+          "sense_count": 15,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "save",
+          "query_present": true,
+          "sense_count": 8,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "mark",
+          "query_present": true,
+          "sense_count": 7,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "may",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "nice",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "bath",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "jack",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "earth",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "atlas",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "acre",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spring",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bank",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "light",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "right",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "watch",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "match",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "mean",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "kind",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "fair",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "sound",
+          "query_present": true,
+          "sense_count": 9,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "point",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "charge",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "current",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "novel",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "figure",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "draft",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "issue",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scale",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "case",
+          "query_present": true,
+          "sense_count": 7,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "matter",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "corridor",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "melancholy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "courage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "curious",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fascinate",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "whisper",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "glance",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "murmur",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "tremble",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "shadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "lantern",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "staircase",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "meadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "cottage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carriage",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "servant",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "stranger",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "journey",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "silence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "sudden",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "weary",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "gentle",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fierce",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "ancient",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "narrow",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "beneath",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "beyond",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scarcely",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "despite",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "vanish",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "evidence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "theory",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "method",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "research",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "economy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "climate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "species",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "energy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "policy",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "resource",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "structure",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "process",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "function",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "system",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "network",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "context",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "culture",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "society",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "history",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "language",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "memory",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "attention",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "behavior",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "technology",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "environment",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "consequence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "principle",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "analysis",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "data",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "measure",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "children",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "gave",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "teeth",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "running",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "written",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "went",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "better",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "leaves",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "wolves",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "studies",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carried",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "beginning",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "stopped",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "chosen",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "understood",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "terrible",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "Iran",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "chaos",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "melody",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "resemble",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "resolve",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "candidate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "dictionary",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spelling",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "photograph",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "ambiguous",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "definition",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "transcript",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "recognize",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "pronunciation",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        }
+      ],
+      "categories": {
+        "device": {
+          "any_gloss_match_ratio": 0.7333,
+          "any_gloss_matches": 11,
+          "average_sense_count": 1.07,
+          "cases": 15,
+          "coverage_ratio": 0.9333,
+          "covered": 14,
+          "first_gloss_match_ratio": 0.6667,
+          "first_gloss_matches": 10,
+          "query_present": 14,
+          "query_present_ratio": 0.9333,
+          "usable_chinese_gloss": 14,
+          "usable_chinese_gloss_ratio": 0.9333
+        },
+        "fiction": {
+          "any_gloss_match_ratio": 0.5333,
+          "any_gloss_matches": 16,
+          "average_sense_count": 1.33,
+          "cases": 30,
+          "coverage_ratio": 0.9,
+          "covered": 27,
+          "first_gloss_match_ratio": 0.5333,
+          "first_gloss_matches": 16,
+          "query_present": 27,
+          "query_present_ratio": 0.9,
+          "usable_chinese_gloss": 27,
+          "usable_chinese_gloss_ratio": 0.9
+        },
+        "inflection": {
+          "any_gloss_match_ratio": 0.8,
+          "any_gloss_matches": 12,
+          "average_sense_count": 1.67,
+          "cases": 15,
+          "coverage_ratio": 1.0,
+          "covered": 15,
+          "first_gloss_match_ratio": 0.6667,
+          "first_gloss_matches": 10,
+          "query_present": 15,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 15,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "nonfiction": {
+          "any_gloss_match_ratio": 0.9,
+          "any_gloss_matches": 27,
+          "average_sense_count": 1.4,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.8333,
+          "first_gloss_matches": 25,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "polysemy": {
+          "any_gloss_match_ratio": 0.7667,
+          "any_gloss_matches": 23,
+          "average_sense_count": 4.63,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.3667,
+          "first_gloss_matches": 11,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        }
+      },
+      "metadata": {
+        "byte_count": 7655424,
+        "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "redistribution_status": "approved-and-bundled",
+        "revision": "FreeDict eng-zho 2025.11.23 / pre-Task-23 database",
+        "sha256": "8eb417b7abd99039de6d764e274500a169f267ab388498b35ba75d2a36ad3318"
+      },
+      "quality_gate": {
+        "failures": [
+          {
+            "actual": 0.7417,
+            "metric": "any_gloss_match_ratio",
+            "minimum": 0.9
+          },
+          {
+            "actual": 0.6,
+            "metric": "first_gloss_match_ratio",
+            "minimum": 0.8
+          }
+        ],
+        "passed": false
+      },
+      "summary": {
+        "any_gloss_match_ratio": 0.7417,
+        "any_gloss_matches": 89,
+        "average_sense_count": 2.18,
+        "cases": 120,
+        "coverage_ratio": 0.9667,
+        "covered": 116,
+        "first_gloss_match_ratio": 0.6,
+        "first_gloss_matches": 72,
+        "query_present": 116,
+        "query_present_ratio": 0.9667,
+        "usable_chinese_gloss": 116,
+        "usable_chinese_gloss_ratio": 0.9667
+      }
+    },
+    "freedict_task23_projection": {
+      "cases": [
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "set",
+          "query_present": true,
+          "sense_count": 15,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "save",
+          "query_present": true,
+          "sense_count": 8,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "mark",
+          "query_present": true,
+          "sense_count": 7,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "may",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "nice",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bath",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "jack",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "earth",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "atlas",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "acre",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spring",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bank",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "light",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "right",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "watch",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "match",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "mean",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "kind",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "fair",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "sound",
+          "query_present": true,
+          "sense_count": 9,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "point",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "charge",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "current",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "novel",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "figure",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "draft",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "issue",
+          "query_present": true,
+          "sense_count": 10,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scale",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "case",
+          "query_present": true,
+          "sense_count": 7,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "matter",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "corridor",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "melancholy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "courage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "curious",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fascinate",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "whisper",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "glance",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "murmur",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "tremble",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "shadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "lantern",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "staircase",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "meadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "cottage",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carriage",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "servant",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "stranger",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "journey",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "silence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "sudden",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "weary",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "gentle",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fierce",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "ancient",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "narrow",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "beneath",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "beyond",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scarcely",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "despite",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "vanish",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "evidence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "theory",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "method",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "research",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "economy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "climate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "species",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "energy",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "policy",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "resource",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "structure",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "process",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "function",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "system",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "network",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "context",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "culture",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "society",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "history",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "language",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "memory",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "attention",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "behavior",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "technology",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "environment",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "consequence",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "principle",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "analysis",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "data",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "measure",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "children",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "gave",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "teeth",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "running",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "written",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "went",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "better",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "leaves",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "wolves",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "studies",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carried",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "beginning",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "stopped",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "chosen",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "understood",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "terrible",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "Iran",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "chaos",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "melody",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "resemble",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "resolve",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "candidate",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "dictionary",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spelling",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "photograph",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "ambiguous",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "definition",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "transcript",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "recognize",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "pronunciation",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        }
+      ],
+      "categories": {
+        "device": {
+          "any_gloss_match_ratio": 0.7333,
+          "any_gloss_matches": 11,
+          "average_sense_count": 1.07,
+          "cases": 15,
+          "coverage_ratio": 0.9333,
+          "covered": 14,
+          "first_gloss_match_ratio": 0.6667,
+          "first_gloss_matches": 10,
+          "query_present": 14,
+          "query_present_ratio": 0.9333,
+          "usable_chinese_gloss": 14,
+          "usable_chinese_gloss_ratio": 0.9333
+        },
+        "fiction": {
+          "any_gloss_match_ratio": 0.5333,
+          "any_gloss_matches": 16,
+          "average_sense_count": 1.33,
+          "cases": 30,
+          "coverage_ratio": 0.9,
+          "covered": 27,
+          "first_gloss_match_ratio": 0.5333,
+          "first_gloss_matches": 16,
+          "query_present": 27,
+          "query_present_ratio": 0.9,
+          "usable_chinese_gloss": 27,
+          "usable_chinese_gloss_ratio": 0.9
+        },
+        "inflection": {
+          "any_gloss_match_ratio": 0.8,
+          "any_gloss_matches": 12,
+          "average_sense_count": 1.67,
+          "cases": 15,
+          "coverage_ratio": 1.0,
+          "covered": 15,
+          "first_gloss_match_ratio": 0.6667,
+          "first_gloss_matches": 10,
+          "query_present": 15,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 15,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "nonfiction": {
+          "any_gloss_match_ratio": 0.9,
+          "any_gloss_matches": 27,
+          "average_sense_count": 1.4,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.8333,
+          "first_gloss_matches": 25,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        },
+        "polysemy": {
+          "any_gloss_match_ratio": 0.7667,
+          "any_gloss_matches": 23,
+          "average_sense_count": 4.63,
+          "cases": 30,
+          "coverage_ratio": 1.0,
+          "covered": 30,
+          "first_gloss_match_ratio": 0.4333,
+          "first_gloss_matches": 13,
+          "query_present": 30,
+          "query_present_ratio": 1.0,
+          "usable_chinese_gloss": 30,
+          "usable_chinese_gloss_ratio": 1.0
+        }
+      },
+      "metadata": {
+        "adaptation": "stable common-parts-before-proper-noun ordering",
+        "byte_count": 7655424,
+        "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "redistribution_status": "approved-and-bundled",
+        "revision": "FreeDict eng-zho 2025.11.23 / pre-Task-23 database",
+        "sha256": "8eb417b7abd99039de6d764e274500a169f267ab388498b35ba75d2a36ad3318"
+      },
+      "quality_gate": {
+        "failures": [
+          {
+            "actual": 0.7417,
+            "metric": "any_gloss_match_ratio",
+            "minimum": 0.9
+          },
+          {
+            "actual": 0.6167,
+            "metric": "first_gloss_match_ratio",
+            "minimum": 0.8
+          }
+        ],
+        "passed": false
+      },
+      "summary": {
+        "any_gloss_match_ratio": 0.7417,
+        "any_gloss_matches": 89,
+        "average_sense_count": 2.18,
+        "cases": 120,
+        "coverage_ratio": 0.9667,
+        "covered": 116,
+        "first_gloss_match_ratio": 0.6167,
+        "first_gloss_matches": 74,
+        "query_present": 116,
+        "query_present_ratio": 0.9667,
+        "usable_chinese_gloss": 116,
+        "usable_chinese_gloss_ratio": 0.9667
+      }
+    },
+    "kaikki_zhwiktionary": {
+      "cases": [
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "set",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "save",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "mark",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "may",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "nice",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "bath",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "jack",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "earth",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "atlas",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "acre",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "spring",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "bank",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "light",
+          "query_present": true,
+          "sense_count": 29,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "right",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "watch",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "match",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "mean",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "kind",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fair",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "sound",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "point",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "charge",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "current",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "novel",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "figure",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "draft",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "issue",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "scale",
+          "query_present": true,
+          "sense_count": 33,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "case",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "polysemy",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "matter",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "corridor",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "melancholy",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "courage",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "curious",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fascinate",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "whisper",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "glance",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "murmur",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "tremble",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "shadow",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "lantern",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "staircase",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "meadow",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "cottage",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "carriage",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "servant",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "stranger",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "journey",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "silence",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "sudden",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "weary",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "gentle",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "fierce",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "ancient",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "narrow",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "beneath",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "beyond",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "scarcely",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "fiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "despite",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "fiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "vanish",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "evidence",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "theory",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "method",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "research",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "economy",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "climate",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "species",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "energy",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "policy",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "resource",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "structure",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "process",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "function",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "system",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "network",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "context",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "culture",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "society",
+          "query_present": true,
+          "sense_count": 6,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "history",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "language",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "memory",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "attention",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "behavior",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "technology",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "environment",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "consequence",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "nonfiction",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "principle",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "analysis",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "data",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "nonfiction",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "measure",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "children",
+          "query_present": true,
+          "sense_count": 5,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "gave",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "teeth",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "running",
+          "query_present": false,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "written",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "went",
+          "query_present": false,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "better",
+          "query_present": true,
+          "sense_count": 7,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "leaves",
+          "query_present": false,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "wolves",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "studies",
+          "query_present": false,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "carried",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "beginning",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "stopped",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "chosen",
+          "query_present": true,
+          "sense_count": 14,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "inflection",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "understood",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "terrible",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "Iran",
+          "query_present": true,
+          "sense_count": 2,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "chaos",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "melody",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "resemble",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "resolve",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "candidate",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "dictionary",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "spelling",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "photograph",
+          "query_present": true,
+          "sense_count": 4,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "ambiguous",
+          "query_present": true,
+          "sense_count": 3,
+          "usable_chinese_gloss": true
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "definition",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": false,
+          "first_gloss_matches": false,
+          "query": "transcript",
+          "query_present": false,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": false,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": false,
+          "query": "recognize",
+          "query_present": true,
+          "sense_count": 0,
+          "usable_chinese_gloss": false
+        },
+        {
+          "any_gloss_matches": true,
+          "category": "device",
+          "covered": true,
+          "first_gloss_matches": true,
+          "query": "pronunciation",
+          "query_present": true,
+          "sense_count": 1,
+          "usable_chinese_gloss": true
+        }
+      ],
+      "categories": {
+        "device": {
+          "any_gloss_match_ratio": 0.4,
+          "any_gloss_matches": 6,
+          "average_sense_count": 1.2,
+          "cases": 15,
+          "coverage_ratio": 0.5333,
+          "covered": 8,
+          "first_gloss_match_ratio": 0.4,
+          "first_gloss_matches": 6,
+          "query_present": 8,
+          "query_present_ratio": 0.5333,
+          "usable_chinese_gloss": 6,
+          "usable_chinese_gloss_ratio": 0.4
+        },
+        "fiction": {
+          "any_gloss_match_ratio": 0.2667,
+          "any_gloss_matches": 8,
+          "average_sense_count": 0.8,
+          "cases": 30,
+          "coverage_ratio": 0.4,
+          "covered": 12,
+          "first_gloss_match_ratio": 0.2,
+          "first_gloss_matches": 6,
+          "query_present": 12,
+          "query_present_ratio": 0.4,
+          "usable_chinese_gloss": 10,
+          "usable_chinese_gloss_ratio": 0.3333
+        },
+        "inflection": {
+          "any_gloss_match_ratio": 0.6667,
+          "any_gloss_matches": 10,
+          "average_sense_count": 2.8,
+          "cases": 15,
+          "coverage_ratio": 1.0,
+          "covered": 15,
+          "first_gloss_match_ratio": 0.4667,
+          "first_gloss_matches": 7,
+          "query_present": 11,
+          "query_present_ratio": 0.7333,
+          "usable_chinese_gloss": 13,
+          "usable_chinese_gloss_ratio": 0.8667
+        },
+        "nonfiction": {
+          "any_gloss_match_ratio": 0.6,
+          "any_gloss_matches": 18,
+          "average_sense_count": 1.43,
+          "cases": 30,
+          "coverage_ratio": 0.6333,
+          "covered": 19,
+          "first_gloss_match_ratio": 0.4667,
+          "first_gloss_matches": 14,
+          "query_present": 19,
+          "query_present_ratio": 0.6333,
+          "usable_chinese_gloss": 18,
+          "usable_chinese_gloss_ratio": 0.6
+        },
+        "polysemy": {
+          "any_gloss_match_ratio": 0.2667,
+          "any_gloss_matches": 8,
+          "average_sense_count": 3.2,
+          "cases": 30,
+          "coverage_ratio": 0.6,
+          "covered": 18,
+          "first_gloss_match_ratio": 0.2,
+          "first_gloss_matches": 6,
+          "query_present": 18,
+          "query_present_ratio": 0.6,
+          "usable_chinese_gloss": 15,
+          "usable_chinese_gloss_ratio": 0.5
+        }
+      },
+      "corpus_statistics": {
+        "english_entries": 95736,
+        "english_headwords": 86768,
+        "english_senses": 125361,
+        "estimated_minimal_sqlite_bytes": 10801152,
+        "filtered_uncompressed_jsonl_bytes": 51362200,
+        "sqlite_estimate_excludes": "pronunciations, forms, attribution metadata"
+      },
+      "metadata": {
+        "byte_count": 225542476,
+        "license": "Wiktionary text: CC BY-SA 4.0 and GFDL; per-entry exceptions require review",
+        "redistribution_status": "candidate-requires-attribution-and-entry-filter-audit",
+        "revision": "Last-Modified 2026-07-20 10:00:35 GMT; ETag 6a5df1c3-d71814c",
+        "sha256": "120699dff161d7688ae05638b59e31dee7019bbcf1827954c4c57e228d620e21"
+      },
+      "quality_gate": {
+        "failures": [
+          {
+            "actual": 0.4167,
+            "metric": "any_gloss_match_ratio",
+            "minimum": 0.9
+          },
+          {
+            "actual": 0.6,
+            "metric": "coverage_ratio",
+            "minimum": 0.95
+          },
+          {
+            "actual": 0.325,
+            "metric": "first_gloss_match_ratio",
+            "minimum": 0.8
+          },
+          {
+            "actual": 0.5167,
+            "metric": "usable_chinese_gloss_ratio",
+            "minimum": 0.9
+          }
+        ],
+        "passed": false
+      },
+      "summary": {
+        "any_gloss_match_ratio": 0.4167,
+        "any_gloss_matches": 50,
+        "average_sense_count": 1.86,
+        "cases": 120,
+        "coverage_ratio": 0.6,
+        "covered": 72,
+        "first_gloss_match_ratio": 0.325,
+        "first_gloss_matches": 39,
+        "query_present": 68,
+        "query_present_ratio": 0.5667,
+        "usable_chinese_gloss": 62,
+        "usable_chinese_gloss_ratio": 0.5167
+      }
+    }
+  }
+}

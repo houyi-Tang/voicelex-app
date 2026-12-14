@@ -1,0 +1,26 @@
+{
+  "evaluation_date": "2026-07-23",
+  "sources": {
+    "ecdict": {
+      "download_url": "https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv",
+      "license": "Repository declares MIT; assembled definition provenance is not established",
+      "redistribution_status": "internal-reference-only",
+      "revision": "bc015ed2e24a7abef49fc6dbbb7fe32c1dadaf8b",
+      "sha256": "1a6947e04785db63613a92e14903cdae7954f7e84860b10e68e5c7cbb3f9c3cf"
+    },
+    "freedict": {
+      "download_url": "bundled:VoiceLex/Resources/VoiceLexDictionary.sqlite3",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "redistribution_status": "approved-and-bundled",
+      "revision": "FreeDict eng-zho 2025.11.23 / pre-Task-23 database",
+      "sha256": "8eb417b7abd99039de6d764e274500a169f267ab388498b35ba75d2a36ad3318"
+    },
+    "kaikki_zhwiktionary": {
+      "download_url": "https://kaikki.org/dictionary/downloads/zh/zh-extract.jsonl.gz",
+      "license": "Wiktionary text: CC BY-SA 4.0 and GFDL; per-entry exceptions require review",
+      "redistribution_status": "candidate-requires-attribution-and-entry-filter-audit",
+      "revision": "Last-Modified 2026-07-20 10:00:35 GMT; ETag 6a5df1c3-d71814c",
+      "sha256": "120699dff161d7688ae05638b59e31dee7019bbcf1827954c4c57e228d620e21"
+    }
+  }
+}

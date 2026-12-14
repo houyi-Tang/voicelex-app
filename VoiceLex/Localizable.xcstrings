@@ -1,0 +1,734 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "accessibility.photographPage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Photograph page" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "拍摄书页" } }
+      }
+    },
+    "accessibility.replacePageContext" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Replace page context" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "替换书页上下文" } }
+      }
+    },
+    "accessibility.settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "设置" } }
+      }
+    },
+    "camera.metric.lines" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Lines" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "行数" } }
+      }
+    },
+    "camera.metric.sentences" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sentences" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "句子数" } }
+      }
+    },
+    "camera.metric.words" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Words" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "单词数" } }
+      }
+    },
+    "camera.noPage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No Page Yet" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "尚未拍摄书页" } }
+      }
+    },
+    "camera.photographPage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Photograph Page" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "拍摄书页" } }
+      }
+    },
+    "camera.readingPage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reading page…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在读取书页…" } }
+      }
+    },
+    "camera.retakePage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Retake Page" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "重拍书页" } }
+      }
+    },
+    "camera.scanFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Page Scan Failed" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "书页扫描失败" } }
+      }
+    },
+    "camera.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Page Context" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "书页上下文" } }
+      }
+    },
+    "camera.usePage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Use Page" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "使用此页" } }
+      }
+    },
+    "common.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "取消" } }
+      }
+    },
+    "common.done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "完成" } }
+      }
+    },
+    "common.ok" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "好" } }
+      }
+    },
+    "definition.fewerSenses" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Fewer senses" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "收起释义" } }
+      }
+    },
+    "definition.moreSenses" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%lld more senses" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "另外 %lld 个释义" } }
+      }
+    },
+    "dictionary.changes.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "VoiceLex merged duplicate headwords, excluded empty Chinese translations, and generated common word forms for offline lookup." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "VoiceLex 合并了重复词条、排除了空白中文翻译，并生成了常用词形供离线查询。" } }
+      }
+    },
+    "dictionary.changes.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Changes" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "数据变更" } }
+      }
+    },
+    "dictionary.details.edition" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Edition" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "版本" } }
+      }
+    },
+    "dictionary.details.headwords" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Headwords" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "词条数" } }
+      }
+    },
+    "dictionary.details.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dictionary" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "词典" } }
+      }
+    },
+    "dictionary.details.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Details" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "详情" } }
+      }
+    },
+    "dictionary.license.full" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Read Full License" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "阅读完整许可证" } }
+      }
+    },
+    "dictionary.license.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dictionary License" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "词典许可证" } }
+      }
+    },
+    "dictionary.source.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Based on Wiktionary data processed through DBnary and WikDict, then distributed by FreeDict under CC BY-SA 3.0." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "数据源自 Wiktionary，经 DBnary 和 WikDict 处理，由 FreeDict 按 CC BY-SA 3.0 发布。" } }
+      }
+    },
+    "dictionary.source.license" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "CC BY-SA 3.0" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "CC BY-SA 3.0 许可证" } }
+      }
+    },
+    "dictionary.source.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Source and License" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "来源与许可" } }
+      }
+    },
+    "dictionary.source.website" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "FreeDict Source" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "FreeDict 数据源" } }
+      }
+    },
+    "dictionary.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Offline Dictionary" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "离线词典" } }
+      }
+    },
+    "error.ai.dailyLimitReached" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The daily AI request limit has been reached. Local lookup still works." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已达到每日 AI 请求上限，本地查词仍可使用。" } }
+      }
+    },
+    "error.ai.invalidConfiguration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Enter a valid HTTPS base URL and model before testing the connection." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "测试连接前，请输入有效的 HTTPS 基础 URL 和模型。" } }
+      }
+    },
+    "error.ai.invalidCredential" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The API key was rejected. Check it and try again." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "API 密钥被拒绝，请检查后重试。" } }
+      }
+    },
+    "error.ai.malformedResponse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider returned an invalid response." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商返回了无效响应。" } }
+      }
+    },
+    "error.ai.networkUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The network is unavailable. Local lookup still works." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "网络不可用，本地查词仍可使用。" } }
+      }
+    },
+    "error.ai.modelUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This AI model is unavailable. Update VoiceLex, or choose another provider in Settings." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此 AI 模型不可用，请更新 VoiceLex，或在设置中选择其他服务商。" } }
+      }
+    },
+    "error.ai.noCredential" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add an API key before testing the connection." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "请先添加 API 密钥，再测试连接。" } }
+      }
+    },
+    "error.ai.providerRejected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider rejected the request." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商拒绝了请求。" } }
+      }
+    },
+    "error.ai.quotaExceeded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider reports that this account has no available quota." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商报告此账户没有可用额度。" } }
+      }
+    },
+    "error.ai.rateLimited" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider is rate limiting requests. Try again later." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商限制了请求频率，请稍后重试。" } }
+      }
+    },
+    "error.ai.rescueFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "AI rescue failed. Local candidates are still available." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "AI 辅助失败，本地候选词仍可使用。" } }
+      }
+    },
+    "error.ai.responseTooLarge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider response exceeded the safety limit." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商响应超过安全大小限制。" } }
+      }
+    },
+    "error.ai.settingsUpdateFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The AI setting couldn't be updated." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法更新 AI 设置。" } }
+      }
+    },
+    "error.ai.timeout" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The provider took too long to respond." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商响应时间过长。" } }
+      }
+    },
+    "error.ai.unsupportedProvider" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This provider is not available yet." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此服务商暂不可用。" } }
+      }
+    },
+    "error.audioEngine" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Audio engine error: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "音频引擎错误：%@" } }
+      }
+    },
+    "error.audioSession" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Audio session error: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "音频会话错误：%@" } }
+      }
+    },
+    "error.cameraUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Camera isn't available on this device." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此设备当前无法使用相机。" } }
+      }
+    },
+    "error.dictionary.invalid" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The offline dictionary is damaged. Reinstall VoiceLex." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "离线词典已损坏，请重新安装 VoiceLex。" } }
+      }
+    },
+    "error.dictionary.missing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The offline dictionary is missing. Reinstall VoiceLex." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "缺少离线词典，请重新安装 VoiceLex。" } }
+      }
+    },
+    "error.dictionary.query" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The offline dictionary couldn't be read. Try again." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法读取离线词典，请重试。" } }
+      }
+    },
+    "error.dictionary.schema" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The offline dictionary needs a newer version of VoiceLex." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此离线词典需要更新版本的 VoiceLex。" } }
+      }
+    },
+    "error.invalidCameraImage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The captured page couldn't be read. Please retake it." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法读取拍摄的书页，请重新拍摄。" } }
+      }
+    },
+    "error.microphonePermission" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Microphone access is required to listen for spoken words." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "需要麦克风权限才能听取说出的单词。" } }
+      }
+    },
+    "error.ocrNoText" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No English text was found. Please retake the page." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "未找到英文文本，请重新拍摄书页。" } }
+      }
+    },
+    "error.ocrRecognition" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Text recognition failed. Try brighter light and keep the page flat." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "文字识别失败，请增加光线并保持书页平整。" } }
+      }
+    },
+    "error.secureStorage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The API key couldn't be stored securely." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法安全存储 API 密钥。" } }
+      }
+    },
+    "error.speechModelPreparation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The on-device speech model couldn't be prepared. Check the connection and try again." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法准备设备端语音模型，请检查网络后重试。" } }
+      }
+    },
+    "error.speechPermission" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Speech recognition access is required to transcribe spoken words." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "需要语音识别权限才能转写说出的单词。" } }
+      }
+    },
+    "error.speechUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "On-device speech recognition isn't available on this device right now." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此设备当前无法使用设备端语音识别。" } }
+      }
+    },
+    "language.english" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "English" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "英语" } }
+      }
+    },
+    "language.simplifiedChinese" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Simplified Chinese" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "简体中文" } }
+      }
+    },
+    "language.system" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "System Default" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "跟随系统" } }
+      }
+    },
+    "provider.custom" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Custom" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "自定义" } }
+      }
+    },
+    "reading.askAI" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Ask AI" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "询问 AI" } }
+      }
+    },
+    "reading.latency" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Last utterance latency: %lld ms" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "上次语句延迟：%lld 毫秒" } }
+      }
+    },
+    "reading.pause" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pause" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "暂停" } }
+      }
+    },
+    "reading.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "开始" } }
+      }
+    },
+    "settings.aiRescue.allowContext" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Allow text context upload" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "允许上传文本上下文" } }
+      }
+    },
+    "settings.aiRescue.automatic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Use automatic AI rescue" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "自动使用 AI 辅助" } }
+      }
+    },
+    "settings.aiRescue.dailyLimitLabel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Daily request limit" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "每日请求上限" } }
+      }
+    },
+    "settings.aiRescue.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "AI Rescue" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "AI 辅助" } }
+      }
+    },
+    "settings.definition.hideEnglish" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Hide English definitions" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "隐藏英文释义" } }
+      }
+    },
+    "settings.definition.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Definitions" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "释义显示" } }
+      }
+    },
+    "settings.apiKey.delete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete Key" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "删除密钥" } }
+      }
+    },
+    "settings.apiKey.enter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Enter API key" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "输入 API 密钥" } }
+      }
+    },
+    "settings.apiKey.save" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save Key" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "保存密钥" } }
+      }
+    },
+    "settings.apiKey.saved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Saved key" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已保存密钥" } }
+      }
+    },
+    "settings.apiKey.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "API Key" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "API 密钥" } }
+      }
+    },
+    "settings.apiKey.test" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Test Connection" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "测试连接" } }
+      }
+    },
+    "settings.connection.succeeded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Connection successful." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "连接成功。" } }
+      }
+    },
+    "settings.connection.testing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Testing connection…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在测试连接…" } }
+      }
+    },
+    "settings.custom.baseURL" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Base URL" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "基础 URL" } }
+      }
+    },
+    "settings.custom.model" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Model" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "模型" } }
+      }
+    },
+    "settings.custom.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Custom" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "自定义" } }
+      }
+    },
+    "settings.dictionary.about" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About Offline Dictionary" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "关于离线词典" } }
+      }
+    },
+    "settings.dictionary.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dictionary" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "词典" } }
+      }
+    },
+    "settings.language.picker" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "App Language" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "应用语言" } }
+      }
+    },
+    "settings.language.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "语言" } }
+      }
+    },
+    "settings.privacy.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Only the transcript, candidates, and one permitted local sentence are sent. Photos, audio, and lookup history are never included." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "仅发送转写文本、候选词和一条获准上传的本地句子。照片、音频和查词历史绝不会上传。" } }
+      }
+    },
+    "settings.privacy.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Privacy" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "隐私" } }
+      }
+    },
+    "settings.provider.picker" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "AI service" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "AI 服务" } }
+      }
+    },
+    "settings.provider.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Provider" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "服务商" } }
+      }
+    },
+    "settings.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "设置" } }
+      }
+    },
+    "status.ambiguous" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Not sure — choose one" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "不确定，请选择" } }
+      }
+    },
+    "status.hearing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Hearing…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在听取…" } }
+      }
+    },
+    "status.idle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Idle" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "空闲" } }
+      }
+    },
+    "status.listening" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Listening…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在聆听…" } }
+      }
+    },
+    "status.paused" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Paused" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已暂停" } }
+      }
+    },
+    "status.preparingSpeechRecognition" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Preparing speech recognition…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在准备语音识别…" } }
+      }
+    },
+    "status.processing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Finding the word…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在查找单词…" } }
+      }
+    },
+    "status.requestingPermission" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Requesting permission…" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在请求权限…" } }
+      }
+    },
+    "status.resolved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Found" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已找到" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
